@@ -1,0 +1,44 @@
+{
+    "namespace": "STGEMei_generator_survival",
+    "RECIPES_GRID@mei_recipe_common.recipes_grid": {
+        "$recipe_ui_template": "STGEMei_generator_survival.recipe"
+    },
+    "PREVIEW@mei_recipe_common.preview": {
+        "$recipe_content_template": "STGEMei_generator_survival.content_panel"
+    },
+    "content_panel@STGERecipeUI.generator_survival": {
+        "$recipe_item_slot": "mei_common.item_panel",
+        "$recipe_fluid_slot": "SkyblueMeiCommon.fluid_slot",
+        "$recipe_power_hover": "SkyblueMeiCommon.power_hover",
+        "$recipe_progress_hover": "SkyblueMeiCommon.progress_hover"
+    },
+    "recipe@mei_recipe_common.recipe_panel": {
+        "size": [
+            188,
+            66
+        ],
+        "controls": [
+            {
+                "wrapper": {
+                    "type": "panel",
+                    "size": [
+                        154,
+                        62
+                    ],
+                    "layer": 1,
+                    "controls": [
+                        {
+                            "content@STGEMei_generator_survival.content_panel": {}
+                        },
+                        {
+                            "buttons@mei_recipe_common.buttons_panel_vertical": {
+                                "$tree_button_ignored": true,
+                                "$plus_button_ignored": true
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

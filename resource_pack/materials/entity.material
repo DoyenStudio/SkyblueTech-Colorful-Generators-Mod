@@ -1,0 +1,24 @@
+{
+    "materials": {
+        "version": "1.0.0",
+        "stge_rainbow_rays:entity": {
+            "vertexShader": "shaders/glsl/stge_rainbow_rays.vertex.glsl",
+            "fragmentShader": "shaders/glsl/stge_rainbow_rays.fragment.glsl",
+            "+states": [
+                "Blending",
+                "DisableCulling",
+                "DisableDepthWrite",
+                "DisableAlphaWrite"
+            ],
+            "+defines": [
+                "USE_SKINNING"
+            ],
+            "blendSrc": "SourceAlpha",
+            "blendDst": "One"
+        },
+        "stge_rainbow_rays_depth:stge_rainbow_rays": {
+            "-states": ["DisableDepthWrite"],
+            "+states": ["DisableColorWrite"]
+        }
+    }
+}

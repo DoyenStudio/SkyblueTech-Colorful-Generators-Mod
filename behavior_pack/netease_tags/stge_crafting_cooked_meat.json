@@ -1,0 +1,13 @@
+{
+  "type": "item",
+  "identifier": "stge:crafting_cooked_meat",
+  "items": [
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_beef",
+    "minecraft:cooked_chicken",
+    "minecraft:cooked_mutton",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_fish",
+    "minecraft:cooked_rabbit"
+  ]
+}

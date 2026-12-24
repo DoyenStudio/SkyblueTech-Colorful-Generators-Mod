@@ -1,0 +1,9 @@
+{
+    "category": [
+        {
+            "icon": "textures/blocks/stge/rainbow_generator_side",
+            "labelText": "itemCategory.name.stge",
+            "name": "stge"
+        }
+    ]
+}

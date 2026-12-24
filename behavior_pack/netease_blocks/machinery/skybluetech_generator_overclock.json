@@ -1,0 +1,219 @@
+{
+    "format_version": "1.21.70",
+    "minecraft:block": {
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 3
+            },
+            "minecraft:geometry": {
+                "identifier": "minecraft:geometry.full_block"
+            },
+            "netease:block_container": {
+                "container_size": 4,
+                "custom_description": "超频发电机",
+                "screen_name": "STGEGeneratorUI.overclock_main",
+                "hopper": {
+                    "input": true,
+                    "output": true,
+                    "input_slot": [
+                        {
+                            "face": 0,
+                            "slot": [
+                                0
+                            ]
+                        },
+                        {
+                            "face": 1,
+                            "slot": [
+                                0
+                            ]
+                        },
+                        {
+                            "face": 2,
+                            "slot": [
+                                0
+                            ]
+                        },
+                        {
+                            "face": 3,
+                            "slot": [
+                                0
+                            ]
+                        },
+                        {
+                            "face": 4,
+                            "slot": [
+                                0
+                            ]
+                        },
+                        {
+                            "face": 5,
+                            "slot": [
+                                0
+                            ]
+                        }
+                    ],
+                    "output_slot": [
+                        2
+                    ]
+                }
+            },
+            "netease:block_entity": {
+                "client_tick": false,
+                "movable": false,
+                "tick": false
+            },
+            "netease:custom_tips": {
+                "value": "\n§7极速燃尽固体燃料以换取爆发式高功率输出。\n§6单份燃料总电量较低，不接受熔岩桶。"
+            },
+            "netease:listen_block_remove": {
+                "value": true
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            },
+            "netease:tier": {
+                "destroy_special": true,
+                "digger": "pickaxe",
+                "level": 2
+            },
+            "tag:piston_denier": {},
+            "tag:redstoneflux_connectable": {},
+            "tag:redstoneflux_generator": {},
+            "tag:redstoneflux_provider": {},
+            "tag:skybluetech_container": {},
+            "tag:skybluetech_generator": {},
+            "tag:skybluetech_machine": {},
+            "minecraft:material_instances": {
+                "down": {
+                    "texture": "stge:generator_overclock_bottom",
+                    "render_method": "opaque"
+                },
+                "up": {
+                    "texture": "stge:generator_overclock_top",
+                    "render_method": "opaque"
+                },
+                "north": {
+                    "texture": "stge:generator_overclock_front",
+                    "render_method": "opaque"
+                },
+                "south": {
+                    "texture": "stge:generator_overclock_side",
+                    "render_method": "opaque"
+                },
+                "east": {
+                    "texture": "stge:generator_overclock_side",
+                    "render_method": "opaque"
+                },
+                "west": {
+                    "texture": "stge:generator_overclock_side",
+                    "render_method": "opaque"
+                }
+            },
+            "netease:redstone": {
+                "type": "consumer"
+            }
+        },
+        "description": {
+            "base_block": "netease_container",
+            "category": "stge",
+            "identifier": "stge:generator_overclock",
+            "states": {
+                "skybluetech:active": [
+                    false,
+                    true
+                ]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 180
+                }
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('skybluetech:active')",
+                "components": {
+                    "minecraft:material_instances": {
+                        "down": {
+                            "texture": "stge:generator_overclock_bottom",
+                            "render_method": "opaque"
+                        },
+                        "up": {
+                            "texture": "stge:generator_overclock_top",
+                            "render_method": "opaque"
+                        },
+                        "north": {
+                            "texture": "stge:generator_overclock_front_active",
+                            "render_method": "opaque"
+                        },
+                        "south": {
+                            "texture": "stge:generator_overclock_side",
+                            "render_method": "opaque"
+                        },
+                        "east": {
+                            "texture": "stge:generator_overclock_side",
+                            "render_method": "opaque"
+                        },
+                        "west": {
+                            "texture": "stge:generator_overclock_side",
+                            "render_method": "opaque"
+                        }
+                    },
+                    "minecraft:light_emission": 3
+                }
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'south'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'north'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'east'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'west'"
+            }
+        ]
+    }
+}

@@ -1,0 +1,5 @@
+Original pixel art: Extra Utilities 2 by RWTema.
+Source: Extra-Utilities-2-Source/1.10.2/src/main/resources/assets/extrautils2/textures.
+Machine base RGB is multiplied by MachineInit.java color, then generator_on/off is alpha-composited on the front and the original icon on the top, matching BlockMachine.java.
+Survivalist casing uses Minecraft vanilla furnace_top/furnace_side.
+Rainbow textures are copied without recoloring.

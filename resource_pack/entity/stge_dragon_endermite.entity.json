@@ -1,0 +1,28 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "stge:dragon_endermite",
+      "materials": {
+        "default": "endermite"
+      },
+      "geometry": {
+        "default": "geometry.endermite"
+      },
+      "textures": {
+        "default": "textures/entity/endermite"
+      },
+      "animations": {
+        "move": "animation.endermite.move"
+      },
+      "render_controllers": [
+        "controller.render.endermite"
+      ],
+      "animation_controllers": [
+        {
+          "move": "controller.animation.endermite.move"
+        }
+      ]
+    }
+  }
+}

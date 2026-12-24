@@ -1,0 +1,22 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stge:rainbow_rays",
+            "geometry": {
+                "default": "geometry.stge.rainbow_rays"
+            },
+            "materials": {
+                "default": "stge_rainbow_rays",
+                "depth": "stge_rainbow_rays_depth"
+            },
+            "textures": {
+                "default": "textures/blocks/stge/rainbow_generator_side"
+            },
+            "render_controllers": [
+                "controller.render.default",
+                "controller.render.stge.rainbow_rays_depth"
+            ]
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "蔚蓝科技：彩虹能量 RP",
+    "description": "Resources for SkyblueTech Generator Expansion",
+    "uuid": "4a623d08-65d0-4116-ab02-c2ce4feecff1",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8b107705-2178-444e-8ca2-128108a18dc9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "148e0c5e-11ff-4a5c-96dd-66fb04629890",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

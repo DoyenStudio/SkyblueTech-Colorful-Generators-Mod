@@ -1,0 +1,25 @@
+{
+    "ui_defs": [
+        "ui/STGEGeneratorUI.json",
+        "ui/STGERainbowUI.json",
+        "ui/STGERecipeUI.json",
+        "ui/STGEMeiFuel.json",
+        "ui/mei_fuels/generator_survival.json",
+        "ui/mei_fuels/generator_furnace.json",
+        "ui/mei_fuels/generator_culinary.json",
+        "ui/mei_fuels/generator_potion.json",
+        "ui/mei_fuels/generator_tnt.json",
+        "ui/mei_fuels/generator_lava.json",
+        "ui/mei_fuels/generator_pink.json",
+        "ui/mei_fuels/generator_netherstar.json",
+        "ui/mei_fuels/generator_ender.json",
+        "ui/mei_fuels/generator_redstone.json",
+        "ui/mei_fuels/generator_overclock.json",
+        "ui/mei_fuels/generator_dragonsbreath.json",
+        "ui/mei_fuels/generator_ice.json",
+        "ui/mei_fuels/generator_death.json",
+        "ui/mei_fuels/generator_enchant.json",
+        "ui/mei_fuels/generator_slime.json",
+        "ui/STGECreativeChestUI.json"
+    ]
+}

@@ -1,0 +1,6 @@
+Original pixel art: Extra Utilities 2 by RWTema, version 1.9.9.
+Source commit: 9e478a1f48b559c404747c663cbb29bd8acf93d9.
+Source textures: 1.10.2/src/main/resources/assets/extrautils2/textures/chest_creative.png, chest_creative_side.png, chest_creative_front.png.
+Copied unchanged. Source LICENSE.md: All rights reserved (sorry).
+Block geometry follows BlockCreativeChest.createBaseModel: inset 14x14x14 body and 4x5x1 latch.
+UI uses vanilla dialog_background_opaque, cell_image_panel, inventory/hotbar templates and host machine_title_bar; static arrow texture is generated.

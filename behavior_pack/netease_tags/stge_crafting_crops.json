@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "stge:crafting_crops",
+  "items": [
+    "minecraft:wheat",
+    "minecraft:potato",
+    "minecraft:carrot"
+  ]
+}

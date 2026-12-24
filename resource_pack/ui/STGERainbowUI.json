@@ -1,0 +1,2255 @@
+{
+    "namespace": "STGERainbowUI",
+    "content": {
+        "type": "panel",
+        "size": [
+            176,
+            112
+        ],
+        "controls": [
+            {
+                "bg@common.dialog_background_opaque": {
+                    "layer": 0
+                }
+            },
+            {
+                "title_bar@SkybluePanelLib.machine_title_bar": {}
+            },
+            {
+                "close_btn@common.button": {
+                    "type": "button",
+                    "layer": 21,
+                    "$control_alpha": 1,
+                    "$is_new_nine_slice": false,
+                    "$texture_layer": 2,
+                    "$nine_slice_buttom": 0,
+                    "$nine_slice_left": 0,
+                    "$nine_slice_right": 0,
+                    "$nine_slice_top": 0,
+                    "$label_font_size": "normal",
+                    "$label_offset": [
+                        0,
+                        0
+                    ],
+                    "$default_texture": "textures/ui/close_button_default",
+                    "$hover_texture": "textures/ui/close_button_default",
+                    "$pressed_texture": "textures/ui/close_button_default",
+                    "$nineslice_size": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "$label_text": "",
+                    "$label_color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_font_scale_factor": 1,
+                    "$label_layer": 3,
+                    "$pressed_button_name": "#STGERainbowUI.close",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
+                    "is_handle_button_move_event": true,
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "$pressed_button_name",
+                            "mapping_type": "pressed"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default@netease_editor_template_namespace.default": {}
+                        },
+                        {
+                            "hover@netease_editor_template_namespace.hover": {}
+                        },
+                        {
+                            "pressed@netease_editor_template_namespace.pressed": {}
+                        },
+                        {
+                            "button_label@netease_editor_template_namespace.button_label": {}
+                        }
+                    ],
+                    "anchor_from": "top_right",
+                    "anchor_to": "top_right",
+                    "offset": [
+                        -3,
+                        3
+                    ],
+                    "size": [
+                        15,
+                        15
+                    ]
+                }
+            },
+            {
+                "rainbow_core": {
+                    "type": "panel",
+                    "layer": 2,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "color": [
+                                    0.2,
+                                    0.2,
+                                    0.2
+                                ],
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "image",
+                                "texture": "textures/blocks/stge/rainbow_generator_side",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "color": [
+                                    0.65,
+                                    0.65,
+                                    0.65
+                                ],
+                                "alpha": 0.45,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "frame": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                "layer": 2,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "layer": 5
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        18
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGERainbowUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        39
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "telemetry": {
+                    "type": "panel",
+                    "layer": 1,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "power_text": {
+                                "type": "label",
+                                "text": "0 RF/t",
+                                "color": [
+                                    0.18,
+                                    0.18,
+                                    0.18
+                                ],
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 1.05,
+                                "shadow": false,
+                                "layer": 4,
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    5
+                                ],
+                                "size": [
+                                    110,
+                                    12
+                                ]
+                            }
+                        },
+                        {
+                            "spectrum_text": {
+                                "type": "label",
+                                "text": "光谱 0 / 16",
+                                "color": [
+                                    0.38,
+                                    0.38,
+                                    0.38
+                                ],
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.85,
+                                "shadow": false,
+                                "layer": 4,
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    17
+                                ],
+                                "size": [
+                                    110,
+                                    10
+                                ]
+                            }
+                        },
+                        {
+                            "spectrum_bar": {
+                                "type": "panel",
+                                "anchor_from": "bottom_middle",
+                                "anchor_to": "bottom_middle",
+                                "offset": [
+                                    0,
+                                    -4
+                                ],
+                                "size": [
+                                    106,
+                                    6
+                                ],
+                                "layer": 3,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.28,
+                                                0.28,
+                                                0.28
+                                            ],
+                                            "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                            ],
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "mask": {
+                                            "type": "image",
+                                            "texture": "textures/ui/stge/rainbow_spectrum_bar",
+                                            "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                            ],
+                                            "clip_direction": "left",
+                                            "clip_ratio": 1,
+                                            "clip_pixelperfect": true,
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "layer": 6
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        29,
+                        18
+                    ],
+                    "size": [
+                        118,
+                        39
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        18
+                    ],
+                    "size": [
+                        18,
+                        39
+                    ]
+                }
+            },
+            {
+                "spectrum_tray": {
+                    "type": "panel",
+                    "layer": 1,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "gen_0": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_survival_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    2,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_1": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_furnace_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    22,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_2": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_culinary_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    42,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_3": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_potion_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    62,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_4": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_tnt_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    82,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_5": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_lava_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    102,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_6": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_pink_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    122,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_7": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_netherstar_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    142,
+                                    2
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_8": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_ender_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    2,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_9": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_redstone_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    22,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_10": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_overclock_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    42,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_11": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_dragonsbreath_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    62,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_12": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_ice_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    82,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_13": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_death_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    102,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_14": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_enchant_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    122,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        },
+                        {
+                            "gen_15": {
+                                "type": "panel",
+                                "layer": 2,
+                                "controls": [
+                                    {
+                                        "bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "color": [
+                                                0.22,
+                                                0.22,
+                                                0.22
+                                            ],
+                                            "layer": 0,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "texture": "textures/blocks/stge/generator_slime_front",
+                                            "size": [
+                                                16,
+                                                16
+                                            ],
+                                            "color": [
+                                                0.58,
+                                                0.58,
+                                                0.58
+                                            ],
+                                            "alpha": 0.72,
+                                            "layer": 1,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "frame": {
+                                            "type": "image",
+                                            "texture": "textures/ui/skybluetech/frame_empty_slim",
+                                            "layer": 2,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot_bg": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -1,
+                                                1
+                                            ],
+                                            "size": [
+                                                4,
+                                                4
+                                            ],
+                                            "color": [
+                                                0.12,
+                                                0.24,
+                                                0.12
+                                            ],
+                                            "visible": false,
+                                            "layer": 3,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "dot": {
+                                            "type": "image",
+                                            "texture": "textures/ui/white_background",
+                                            "anchor_from": "top_right",
+                                            "anchor_to": "top_right",
+                                            "offset": [
+                                                -2,
+                                                2
+                                            ],
+                                            "size": [
+                                                2,
+                                                2
+                                            ],
+                                            "color": [
+                                                0.35,
+                                                0.92,
+                                                0.35
+                                            ],
+                                            "visible": false,
+                                            "layer": 4,
+                                            "keep_ratio": false,
+                                            "fill": true
+                                        }
+                                    },
+                                    {
+                                        "info@SkybluePanelLib.hover_info": {
+                                            "layer": 6
+                                        }
+                                    }
+                                ],
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    142,
+                                    22
+                                ],
+                                "size": [
+                                    18,
+                                    18
+                                ]
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        63
+                    ],
+                    "size": [
+                        162,
+                        42
+                    ]
+                }
+            }
+        ]
+    },
+    "screen_root": {
+        "type": "panel",
+        "controls": [
+            {
+                "panel@STGERainbowUI.content": {}
+            }
+        ]
+    },
+    "main@common.base_screen": {
+        "$screen_content": "STGERainbowUI.screen_root",
+        "$title_text": "彩虹发电机",
+        "$show_led": true
+    }
+}

@@ -1,0 +1,147 @@
+{
+    "format_version": "1.21.70",
+    "minecraft:block": {
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 3
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.stge.rainbow_generator_top"
+            },
+            "netease:custom_tips": {
+                "value": "\n§7用于与下半部分合成完整的§d彩虹发电机§7。"
+            },
+            "netease:listen_block_remove": {
+                "value": true
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            },
+            "netease:tier": {
+                "destroy_special": true,
+                "digger": "pickaxe",
+                "level": 2
+            },
+            "minecraft:material_instances": {
+                "down": {
+                    "texture": "stge:rainbow_generator_top_center",
+                    "render_method": "opaque"
+                },
+                "up": {
+                    "texture": "stge:rainbow_generator_top_side",
+                    "render_method": "opaque"
+                },
+                "north": {
+                    "texture": "stge:rainbow_generator_top_side",
+                    "render_method": "opaque"
+                },
+                "south": {
+                    "texture": "stge:rainbow_generator_top_side",
+                    "render_method": "opaque"
+                },
+                "east": {
+                    "texture": "stge:rainbow_generator_top_side",
+                    "render_method": "opaque"
+                },
+                "west": {
+                    "texture": "stge:rainbow_generator_top_side",
+                    "render_method": "opaque"
+                }
+            },
+            "netease:aabb": {
+                "collision": {
+                    "min": [
+                        0,
+                        0.5,
+                        0
+                    ],
+                    "max": [
+                        1,
+                        1,
+                        1
+                    ]
+                },
+                "clip": {
+                    "min": [
+                        0,
+                        0.5,
+                        0
+                    ],
+                    "max": [
+                        1,
+                        1,
+                        1
+                    ]
+                }
+            }
+        },
+        "description": {
+            "category": "stge",
+            "identifier": "stge:rainbow_generator_top",
+            "states": {
+                "skybluetech:active": [
+                    false,
+                    true
+                ]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 180
+                }
+            }
+        },
+        "permutations": [
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'south'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'north'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'east'"
+            },
+            {
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                },
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'west'"
+            }
+        ]
+    }
+}

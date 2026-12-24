@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "stge:crafting_death_remains",
+  "items": [
+    "minecraft:bone",
+    "minecraft:rotten_flesh"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+    "groups": [
+        {
+            "group_name": "itemGroup.stge.generators",
+            "icon": "stge:generator_furnace",
+            "list": [
+                "stge:generator_survival",
+                "stge:generator_furnace",
+                "stge:generator_culinary",
+                "stge:generator_potion",
+                "stge:generator_tnt",
+                "stge:generator_lava",
+                "stge:generator_pink",
+                "stge:generator_netherstar",
+                "stge:generator_ender",
+                "stge:generator_redstone",
+                "stge:generator_overclock",
+                "stge:generator_dragonsbreath",
+                "stge:generator_ice",
+                "stge:generator_death",
+                "stge:generator_enchant",
+                "stge:generator_slime"
+            ]
+        },
+        {
+            "group_name": "itemGroup.stge.rainbow",
+            "icon": "stge:rainbow_generator",
+            "list": [
+                "stge:rainbow_generator",
+                "stge:rainbow_generator_top",
+                "stge:rainbow_generator_bottom"
+            ]
+        },
+        {
+            "group_name": "itemGroup.stge.creative",
+            "icon": "stge:creative_chest",
+            "list": [
+                "stge:creative_chest"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,270 @@
+{
+    "resource_pack_name": "stge",
+    "texture_name": "atlas.terrain",
+    "texture_data": {
+        "stge:generator_survival_top": {
+            "textures": "textures/blocks/stge/generator_survival_top"
+        },
+        "stge:generator_survival_side": {
+            "textures": "textures/blocks/stge/generator_survival_side"
+        },
+        "stge:generator_survival_bottom": {
+            "textures": "textures/blocks/stge/generator_survival_bottom"
+        },
+        "stge:generator_survival_front": {
+            "textures": "textures/blocks/stge/generator_survival_front"
+        },
+        "stge:generator_survival_front_active": {
+            "textures": "textures/blocks/stge/generator_survival_front_active"
+        },
+        "stge:generator_furnace_top": {
+            "textures": "textures/blocks/stge/generator_furnace_top"
+        },
+        "stge:generator_furnace_side": {
+            "textures": "textures/blocks/stge/generator_furnace_side"
+        },
+        "stge:generator_furnace_bottom": {
+            "textures": "textures/blocks/stge/generator_furnace_bottom"
+        },
+        "stge:generator_furnace_front": {
+            "textures": "textures/blocks/stge/generator_furnace_front"
+        },
+        "stge:generator_furnace_front_active": {
+            "textures": "textures/blocks/stge/generator_furnace_front_active"
+        },
+        "stge:generator_culinary_top": {
+            "textures": "textures/blocks/stge/generator_culinary_top"
+        },
+        "stge:generator_culinary_side": {
+            "textures": "textures/blocks/stge/generator_culinary_side"
+        },
+        "stge:generator_culinary_bottom": {
+            "textures": "textures/blocks/stge/generator_culinary_bottom"
+        },
+        "stge:generator_culinary_front": {
+            "textures": "textures/blocks/stge/generator_culinary_front"
+        },
+        "stge:generator_culinary_front_active": {
+            "textures": "textures/blocks/stge/generator_culinary_front_active"
+        },
+        "stge:generator_potion_top": {
+            "textures": "textures/blocks/stge/generator_potion_top"
+        },
+        "stge:generator_potion_side": {
+            "textures": "textures/blocks/stge/generator_potion_side"
+        },
+        "stge:generator_potion_bottom": {
+            "textures": "textures/blocks/stge/generator_potion_bottom"
+        },
+        "stge:generator_potion_front": {
+            "textures": "textures/blocks/stge/generator_potion_front"
+        },
+        "stge:generator_potion_front_active": {
+            "textures": "textures/blocks/stge/generator_potion_front_active"
+        },
+        "stge:generator_tnt_top": {
+            "textures": "textures/blocks/stge/generator_tnt_top"
+        },
+        "stge:generator_tnt_side": {
+            "textures": "textures/blocks/stge/generator_tnt_side"
+        },
+        "stge:generator_tnt_bottom": {
+            "textures": "textures/blocks/stge/generator_tnt_bottom"
+        },
+        "stge:generator_tnt_front": {
+            "textures": "textures/blocks/stge/generator_tnt_front"
+        },
+        "stge:generator_tnt_front_active": {
+            "textures": "textures/blocks/stge/generator_tnt_front_active"
+        },
+        "stge:generator_lava_top": {
+            "textures": "textures/blocks/stge/generator_lava_top"
+        },
+        "stge:generator_lava_side": {
+            "textures": "textures/blocks/stge/generator_lava_side"
+        },
+        "stge:generator_lava_bottom": {
+            "textures": "textures/blocks/stge/generator_lava_bottom"
+        },
+        "stge:generator_lava_front": {
+            "textures": "textures/blocks/stge/generator_lava_front"
+        },
+        "stge:generator_lava_front_active": {
+            "textures": "textures/blocks/stge/generator_lava_front_active"
+        },
+        "stge:generator_pink_top": {
+            "textures": "textures/blocks/stge/generator_pink_top"
+        },
+        "stge:generator_pink_side": {
+            "textures": "textures/blocks/stge/generator_pink_side"
+        },
+        "stge:generator_pink_bottom": {
+            "textures": "textures/blocks/stge/generator_pink_bottom"
+        },
+        "stge:generator_pink_front": {
+            "textures": "textures/blocks/stge/generator_pink_front"
+        },
+        "stge:generator_pink_front_active": {
+            "textures": "textures/blocks/stge/generator_pink_front_active"
+        },
+        "stge:generator_netherstar_top": {
+            "textures": "textures/blocks/stge/generator_netherstar_top"
+        },
+        "stge:generator_netherstar_side": {
+            "textures": "textures/blocks/stge/generator_netherstar_side"
+        },
+        "stge:generator_netherstar_bottom": {
+            "textures": "textures/blocks/stge/generator_netherstar_bottom"
+        },
+        "stge:generator_netherstar_front": {
+            "textures": "textures/blocks/stge/generator_netherstar_front"
+        },
+        "stge:generator_netherstar_front_active": {
+            "textures": "textures/blocks/stge/generator_netherstar_front_active"
+        },
+        "stge:generator_ender_top": {
+            "textures": "textures/blocks/stge/generator_ender_top"
+        },
+        "stge:generator_ender_side": {
+            "textures": "textures/blocks/stge/generator_ender_side"
+        },
+        "stge:generator_ender_bottom": {
+            "textures": "textures/blocks/stge/generator_ender_bottom"
+        },
+        "stge:generator_ender_front": {
+            "textures": "textures/blocks/stge/generator_ender_front"
+        },
+        "stge:generator_ender_front_active": {
+            "textures": "textures/blocks/stge/generator_ender_front_active"
+        },
+        "stge:generator_redstone_top": {
+            "textures": "textures/blocks/stge/generator_redstone_top"
+        },
+        "stge:generator_redstone_side": {
+            "textures": "textures/blocks/stge/generator_redstone_side"
+        },
+        "stge:generator_redstone_bottom": {
+            "textures": "textures/blocks/stge/generator_redstone_bottom"
+        },
+        "stge:generator_redstone_front": {
+            "textures": "textures/blocks/stge/generator_redstone_front"
+        },
+        "stge:generator_redstone_front_active": {
+            "textures": "textures/blocks/stge/generator_redstone_front_active"
+        },
+        "stge:generator_overclock_top": {
+            "textures": "textures/blocks/stge/generator_overclock_top"
+        },
+        "stge:generator_overclock_side": {
+            "textures": "textures/blocks/stge/generator_overclock_side"
+        },
+        "stge:generator_overclock_bottom": {
+            "textures": "textures/blocks/stge/generator_overclock_bottom"
+        },
+        "stge:generator_overclock_front": {
+            "textures": "textures/blocks/stge/generator_overclock_front"
+        },
+        "stge:generator_overclock_front_active": {
+            "textures": "textures/blocks/stge/generator_overclock_front_active"
+        },
+        "stge:generator_dragonsbreath_top": {
+            "textures": "textures/blocks/stge/generator_dragonsbreath_top"
+        },
+        "stge:generator_dragonsbreath_side": {
+            "textures": "textures/blocks/stge/generator_dragonsbreath_side"
+        },
+        "stge:generator_dragonsbreath_bottom": {
+            "textures": "textures/blocks/stge/generator_dragonsbreath_bottom"
+        },
+        "stge:generator_dragonsbreath_front": {
+            "textures": "textures/blocks/stge/generator_dragonsbreath_front"
+        },
+        "stge:generator_dragonsbreath_front_active": {
+            "textures": "textures/blocks/stge/generator_dragonsbreath_front_active"
+        },
+        "stge:generator_ice_top": {
+            "textures": "textures/blocks/stge/generator_ice_top"
+        },
+        "stge:generator_ice_side": {
+            "textures": "textures/blocks/stge/generator_ice_side"
+        },
+        "stge:generator_ice_bottom": {
+            "textures": "textures/blocks/stge/generator_ice_bottom"
+        },
+        "stge:generator_ice_front": {
+            "textures": "textures/blocks/stge/generator_ice_front"
+        },
+        "stge:generator_ice_front_active": {
+            "textures": "textures/blocks/stge/generator_ice_front_active"
+        },
+        "stge:generator_death_top": {
+            "textures": "textures/blocks/stge/generator_death_top"
+        },
+        "stge:generator_death_side": {
+            "textures": "textures/blocks/stge/generator_death_side"
+        },
+        "stge:generator_death_bottom": {
+            "textures": "textures/blocks/stge/generator_death_bottom"
+        },
+        "stge:generator_death_front": {
+            "textures": "textures/blocks/stge/generator_death_front"
+        },
+        "stge:generator_death_front_active": {
+            "textures": "textures/blocks/stge/generator_death_front_active"
+        },
+        "stge:generator_enchant_top": {
+            "textures": "textures/blocks/stge/generator_enchant_top"
+        },
+        "stge:generator_enchant_side": {
+            "textures": "textures/blocks/stge/generator_enchant_side"
+        },
+        "stge:generator_enchant_bottom": {
+            "textures": "textures/blocks/stge/generator_enchant_bottom"
+        },
+        "stge:generator_enchant_front": {
+            "textures": "textures/blocks/stge/generator_enchant_front"
+        },
+        "stge:generator_enchant_front_active": {
+            "textures": "textures/blocks/stge/generator_enchant_front_active"
+        },
+        "stge:generator_slime_top": {
+            "textures": "textures/blocks/stge/generator_slime_top"
+        },
+        "stge:generator_slime_side": {
+            "textures": "textures/blocks/stge/generator_slime_side"
+        },
+        "stge:generator_slime_bottom": {
+            "textures": "textures/blocks/stge/generator_slime_bottom"
+        },
+        "stge:generator_slime_front": {
+            "textures": "textures/blocks/stge/generator_slime_front"
+        },
+        "stge:generator_slime_front_active": {
+            "textures": "textures/blocks/stge/generator_slime_front_active"
+        },
+        "stge:rainbow_generator_side": {
+            "textures": "textures/blocks/stge/rainbow_generator_side"
+        },
+        "stge:rainbow_generator_top_side": {
+            "textures": "textures/blocks/stge/rainbow_generator_top_side"
+        },
+        "stge:rainbow_generator_top_center": {
+            "textures": "textures/blocks/stge/rainbow_generator_top_center"
+        },
+        "stge:rainbow_generator_bottom_side": {
+            "textures": "textures/blocks/stge/rainbow_generator_bottom_side"
+        },
+        "stge:rainbow_generator_bottom_center": {
+            "textures": "textures/blocks/stge/rainbow_generator_bottom_center"
+        },
+        "stge:creative_chest_top": {
+            "textures": "textures/blocks/stge/creative_chest_top"
+        },
+        "stge:creative_chest_side": {
+            "textures": "textures/blocks/stge/creative_chest_side"
+        },
+        "stge:creative_chest_front": {
+            "textures": "textures/blocks/stge/creative_chest_front"
+        }
+    }
+}

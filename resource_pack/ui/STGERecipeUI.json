@@ -1,0 +1,1956 @@
+{
+    "namespace": "STGERecipeUI",
+    "content_base": {
+        "type": "panel",
+        "$recipe_item_slot|default": "SkybluePanelLib.recipe_slot",
+        "$recipe_fluid_slot|default": "SkybluePanelLib.fluid_tank",
+        "$recipe_power_hover|default": "SkybluePanelLib.hover_info",
+        "$recipe_progress_hover|default": "MachineRecipeLib.mini_progress_hover",
+        "$face_texture|default": "textures/blocks/stge/generator_furnace_front",
+        "$arrow_mask|default": "textures/ui/skybluetech/progress/arrow_fill",
+        "$arrow_color|default": [
+            1,
+            1,
+            1
+        ],
+        "$accent_color|default": [
+            0.1,
+            0.42,
+            0.66
+        ],
+        "$show_flame|default": false,
+        "$show_enchant_label|default": false,
+        "$single_item_offset|default": [
+            10,
+            21
+        ],
+        "$flame_mask|default": "textures/ui/skybluetech/progress/flame_mask"
+    },
+    "progress_arrow": {
+        "type": "panel",
+        "size": [
+            22,
+            15
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "bg": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/progress/arrow_bg",
+                    "layer": 1,
+                    "keep_ratio": false,
+                    "fill": true
+                }
+            },
+            {
+                "mask": {
+                    "type": "image",
+                    "texture": "$arrow_mask",
+                    "color": "$arrow_color",
+                    "clip_direction": "left",
+                    "clip_pixelperfect": true,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true
+                }
+            }
+        ]
+    },
+    "burn_flame": {
+        "type": "panel",
+        "size": [
+            13,
+            13
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "bg": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/progress/flame_img",
+                    "layer": 1,
+                    "keep_ratio": false,
+                    "fill": true
+                }
+            },
+            {
+                "mask": {
+                    "type": "image",
+                    "texture": "$flame_mask",
+                    "clip_direction": "down",
+                    "clip_pixelperfect": true,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true
+                }
+            }
+        ]
+    },
+    "layout_item@STGERecipeUI.content_base": {
+        "type": "panel",
+        "size": [
+            154,
+            62
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/rect_panel_bg",
+                    "layer": 1
+                }
+            },
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "$face_texture",
+                    "alpha": 0.11,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        11,
+                        8
+                    ],
+                    "size": [
+                        46,
+                        46
+                    ]
+                }
+            },
+            {
+                "stats": {
+                    "type": "panel",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "accent": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    1
+                                ],
+                                "size": [
+                                    "100% - 2px",
+                                    2
+                                ],
+                                "color": "$accent_color",
+                                "alpha": 0.82,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "rate": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    8
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    12
+                                ],
+                                "text": "40 RF/t",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.88,
+                                "color": "$accent_color",
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "sep": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    22
+                                ],
+                                "size": [
+                                    "100% - 10px",
+                                    1
+                                ],
+                                "color": [
+                                    0.35,
+                                    0.35,
+                                    0.35
+                                ],
+                                "alpha": 0.22,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "total": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    26
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    11
+                                ],
+                                "text": "16,000 RF",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.8,
+                                "color": [
+                                    0.22,
+                                    0.22,
+                                    0.22
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "duration": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    39
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    10
+                                ],
+                                "text": "20s",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.78,
+                                "color": [
+                                    0.42,
+                                    0.42,
+                                    0.42
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        4
+                    ],
+                    "size": [
+                        62,
+                        54
+                    ]
+                }
+            },
+            {
+                "power@MachineRecipeLib.energy_meter": {
+                    "layer": 3,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        132,
+                        4
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            },
+            {
+                "body": {
+                    "type": "panel",
+                    "size": [
+                        "100%",
+                        "100%"
+                    ],
+                    "layer": 4,
+                    "controls": [
+                        {
+                            "input": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input0",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": "$single_item_offset",
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "enchant_label": {
+                                            "type": "label",
+                                            "ignored": "(not $show_enchant_label)",
+                                            "text": "",
+                                            "text_alignment": "center",
+                                            "font_type": "default",
+                                            "font_scale_factor": 0.68,
+                                            "color": [
+                                                0.29,
+                                                0.13,
+                                                0.55
+                                            ],
+                                            "localize": false,
+                                            "shadow": false,
+                                            "layer": 2,
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                2,
+                                                40
+                                            ],
+                                            "size": [
+                                                42,
+                                                11
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "flame@STGERecipeUI.burn_flame": {
+                                "layer": 2,
+                                "ignored": "(not $show_flame)",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    39,
+                                    9
+                                ],
+                                "size": [
+                                    13,
+                                    13
+                                ]
+                            }
+                        },
+                        {
+                            "progress@STGERecipeUI.progress_arrow": {
+                                "layer": 2,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    35,
+                                    24
+                                ],
+                                "size": [
+                                    22,
+                                    15
+                                ]
+                            }
+                        },
+                        {
+                            "progress_hover@$recipe_progress_hover": {
+                                "layer": 9,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    35,
+                                    9
+                                ],
+                                "size": [
+                                    22,
+                                    30
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "layout_fluid@STGERecipeUI.content_base": {
+        "type": "panel",
+        "size": [
+            154,
+            62
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/rect_panel_bg",
+                    "layer": 1
+                }
+            },
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "$face_texture",
+                    "alpha": 0.11,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        9,
+                        8
+                    ],
+                    "size": [
+                        46,
+                        46
+                    ]
+                }
+            },
+            {
+                "stats": {
+                    "type": "panel",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "accent": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    1
+                                ],
+                                "size": [
+                                    "100% - 2px",
+                                    2
+                                ],
+                                "color": "$accent_color",
+                                "alpha": 0.82,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "rate": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    8
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    12
+                                ],
+                                "text": "40 RF/t",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.88,
+                                "color": "$accent_color",
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "sep": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    22
+                                ],
+                                "size": [
+                                    "100% - 10px",
+                                    1
+                                ],
+                                "color": [
+                                    0.35,
+                                    0.35,
+                                    0.35
+                                ],
+                                "alpha": 0.22,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "total": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    26
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    11
+                                ],
+                                "text": "16,000 RF",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.8,
+                                "color": [
+                                    0.22,
+                                    0.22,
+                                    0.22
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "duration": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    39
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    10
+                                ],
+                                "text": "20s",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.78,
+                                "color": [
+                                    0.42,
+                                    0.42,
+                                    0.42
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        62,
+                        4
+                    ],
+                    "size": [
+                        64,
+                        54
+                    ]
+                }
+            },
+            {
+                "power@MachineRecipeLib.energy_meter": {
+                    "layer": 3,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        132,
+                        4
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            },
+            {
+                "body": {
+                    "type": "panel",
+                    "size": [
+                        "100%",
+                        "100%"
+                    ],
+                    "layer": 4,
+                    "controls": [
+                        {
+                            "input": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_fluid_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input0",
+                                            "$tank_ticks": "textures/ui/skybluetech/slot_visual/tank_ticks_52",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                8,
+                                                4
+                                            ],
+                                            "size": [
+                                                18,
+                                                54
+                                            ],
+                                            "layer": -5
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "flame@STGERecipeUI.burn_flame": {
+                                "layer": 2,
+                                "ignored": "(not $show_flame)",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    37,
+                                    9
+                                ],
+                                "size": [
+                                    13,
+                                    13
+                                ]
+                            }
+                        },
+                        {
+                            "progress@STGERecipeUI.progress_arrow": {
+                                "layer": 2,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    33,
+                                    24
+                                ],
+                                "size": [
+                                    22,
+                                    15
+                                ]
+                            }
+                        },
+                        {
+                            "progress_hover@$recipe_progress_hover": {
+                                "layer": 9,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    33,
+                                    9
+                                ],
+                                "size": [
+                                    22,
+                                    30
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "layout_fluid_item@STGERecipeUI.content_base": {
+        "type": "panel",
+        "size": [
+            154,
+            62
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/rect_panel_bg",
+                    "layer": 1
+                }
+            },
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "$face_texture",
+                    "alpha": 0.11,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        16,
+                        8
+                    ],
+                    "size": [
+                        46,
+                        46
+                    ]
+                }
+            },
+            {
+                "stats": {
+                    "type": "panel",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "accent": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    1
+                                ],
+                                "size": [
+                                    "100% - 2px",
+                                    2
+                                ],
+                                "color": "$accent_color",
+                                "alpha": 0.82,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "rate": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    8
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    12
+                                ],
+                                "text": "40 RF/t",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.88,
+                                "color": "$accent_color",
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "sep": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    22
+                                ],
+                                "size": [
+                                    "100% - 10px",
+                                    1
+                                ],
+                                "color": [
+                                    0.35,
+                                    0.35,
+                                    0.35
+                                ],
+                                "alpha": 0.22,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "total": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    26
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    11
+                                ],
+                                "text": "16,000 RF",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.8,
+                                "color": [
+                                    0.22,
+                                    0.22,
+                                    0.22
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "duration": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    39
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    10
+                                ],
+                                "text": "20s",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.78,
+                                "color": [
+                                    0.42,
+                                    0.42,
+                                    0.42
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        76,
+                        4
+                    ],
+                    "size": [
+                        52,
+                        54
+                    ]
+                }
+            },
+            {
+                "power@MachineRecipeLib.energy_meter": {
+                    "layer": 3,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        132,
+                        4
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            },
+            {
+                "body": {
+                    "type": "panel",
+                    "size": [
+                        "100%",
+                        "100%"
+                    ],
+                    "layer": 4,
+                    "controls": [
+                        {
+                            "input": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_fluid_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input0",
+                                            "$tank_ticks": "textures/ui/skybluetech/slot_visual/tank_ticks_52",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                6,
+                                                4
+                                            ],
+                                            "size": [
+                                                18,
+                                                54
+                                            ],
+                                            "layer": -5
+                                        }
+                                    },
+                                    {
+                                        "1@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input1",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                27,
+                                                21
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "flame@STGERecipeUI.burn_flame": {
+                                "layer": 2,
+                                "ignored": "(not $show_flame)",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    54,
+                                    9
+                                ],
+                                "size": [
+                                    13,
+                                    13
+                                ]
+                            }
+                        },
+                        {
+                            "progress@STGERecipeUI.progress_arrow": {
+                                "layer": 2,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    50,
+                                    24
+                                ],
+                                "size": [
+                                    22,
+                                    15
+                                ]
+                            }
+                        },
+                        {
+                            "progress_hover@$recipe_progress_hover": {
+                                "layer": 9,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    50,
+                                    9
+                                ],
+                                "size": [
+                                    22,
+                                    30
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "layout_item_out@STGERecipeUI.content_base": {
+        "type": "panel",
+        "size": [
+            154,
+            62
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/rect_panel_bg",
+                    "layer": 1
+                }
+            },
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "$face_texture",
+                    "alpha": 0.11,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        17,
+                        8
+                    ],
+                    "size": [
+                        46,
+                        46
+                    ]
+                }
+            },
+            {
+                "stats": {
+                    "type": "panel",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "accent": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    1
+                                ],
+                                "size": [
+                                    "100% - 2px",
+                                    2
+                                ],
+                                "color": "$accent_color",
+                                "alpha": 0.82,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "rate": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    8
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    12
+                                ],
+                                "text": "40 RF/t",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.88,
+                                "color": "$accent_color",
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "sep": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    22
+                                ],
+                                "size": [
+                                    "100% - 10px",
+                                    1
+                                ],
+                                "color": [
+                                    0.35,
+                                    0.35,
+                                    0.35
+                                ],
+                                "alpha": 0.22,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "total": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    26
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    11
+                                ],
+                                "text": "16,000 RF",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.8,
+                                "color": [
+                                    0.22,
+                                    0.22,
+                                    0.22
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "duration": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    39
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    10
+                                ],
+                                "text": "20s",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.78,
+                                "color": [
+                                    0.42,
+                                    0.42,
+                                    0.42
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        78,
+                        4
+                    ],
+                    "size": [
+                        50,
+                        54
+                    ]
+                }
+            },
+            {
+                "power@MachineRecipeLib.energy_meter": {
+                    "layer": 3,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        132,
+                        4
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            },
+            {
+                "body": {
+                    "type": "panel",
+                    "size": [
+                        "100%",
+                        "100%"
+                    ],
+                    "layer": 4,
+                    "controls": [
+                        {
+                            "input": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input0",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                6,
+                                                21
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "output": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.output0",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                54,
+                                                21
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "flame@STGERecipeUI.burn_flame": {
+                                "layer": 2,
+                                "ignored": "(not $show_flame)",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    33,
+                                    9
+                                ],
+                                "size": [
+                                    13,
+                                    13
+                                ]
+                            }
+                        },
+                        {
+                            "progress@STGERecipeUI.progress_arrow": {
+                                "layer": 2,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    29,
+                                    24
+                                ],
+                                "size": [
+                                    22,
+                                    15
+                                ]
+                            }
+                        },
+                        {
+                            "progress_hover@$recipe_progress_hover": {
+                                "layer": 9,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    29,
+                                    9
+                                ],
+                                "size": [
+                                    22,
+                                    30
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "layout_dual_out@STGERecipeUI.content_base": {
+        "type": "panel",
+        "size": [
+            154,
+            62
+        ],
+        "layer": 1,
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "texture": "textures/ui/skybluetech/rect_panel_bg",
+                    "layer": 1
+                }
+            },
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "$face_texture",
+                    "alpha": 0.11,
+                    "layer": 2,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        17,
+                        8
+                    ],
+                    "size": [
+                        46,
+                        46
+                    ]
+                }
+            },
+            {
+                "stats": {
+                    "type": "panel",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/info_bg",
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "accent": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    1
+                                ],
+                                "size": [
+                                    "100% - 2px",
+                                    2
+                                ],
+                                "color": "$accent_color",
+                                "alpha": 0.82,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "rate": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    8
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    12
+                                ],
+                                "text": "40 RF/t",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.88,
+                                "color": "$accent_color",
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "sep": {
+                                "type": "image",
+                                "texture": "textures/ui/white_background",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    22
+                                ],
+                                "size": [
+                                    "100% - 10px",
+                                    1
+                                ],
+                                "color": [
+                                    0.35,
+                                    0.35,
+                                    0.35
+                                ],
+                                "alpha": 0.22,
+                                "layer": 1,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "total": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    26
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    11
+                                ],
+                                "text": "16,000 RF",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.8,
+                                "color": [
+                                    0.22,
+                                    0.22,
+                                    0.22
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        },
+                        {
+                            "duration": {
+                                "type": "label",
+                                "anchor_from": "top_middle",
+                                "anchor_to": "top_middle",
+                                "offset": [
+                                    0,
+                                    39
+                                ],
+                                "size": [
+                                    "100% - 4px",
+                                    10
+                                ],
+                                "text": "20s",
+                                "text_alignment": "center",
+                                "font_type": "default",
+                                "font_scale_factor": 0.78,
+                                "color": [
+                                    0.42,
+                                    0.42,
+                                    0.42
+                                ],
+                                "localize": false,
+                                "shadow": false,
+                                "layer": 2
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        78,
+                        4
+                    ],
+                    "size": [
+                        50,
+                        54
+                    ]
+                }
+            },
+            {
+                "power@MachineRecipeLib.energy_meter": {
+                    "layer": 3,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        132,
+                        4
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            },
+            {
+                "body": {
+                    "type": "panel",
+                    "size": [
+                        "100%",
+                        "100%"
+                    ],
+                    "layer": 4,
+                    "controls": [
+                        {
+                            "input": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input0",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                6,
+                                                9
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "1@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.input1",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                6,
+                                                33
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "output": {
+                                "type": "panel",
+                                "size": [
+                                    "100%",
+                                    "100%"
+                                ],
+                                "layer": 10,
+                                "controls": [
+                                    {
+                                        "0@$recipe_item_slot": {
+                                            "$binding_name_prefix": "mei_ui.recipe.output0",
+                                            "anchor_from": "top_left",
+                                            "anchor_to": "top_left",
+                                            "offset": [
+                                                54,
+                                                21
+                                            ],
+                                            "size": [
+                                                20,
+                                                20
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "flame@STGERecipeUI.burn_flame": {
+                                "layer": 2,
+                                "ignored": "(not $show_flame)",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    33,
+                                    9
+                                ],
+                                "size": [
+                                    13,
+                                    13
+                                ]
+                            }
+                        },
+                        {
+                            "progress@STGERecipeUI.progress_arrow": {
+                                "layer": 2,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    29,
+                                    24
+                                ],
+                                "size": [
+                                    22,
+                                    15
+                                ]
+                            }
+                        },
+                        {
+                            "progress_hover@$recipe_progress_hover": {
+                                "layer": 9,
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "offset": [
+                                    29,
+                                    9
+                                ],
+                                "size": [
+                                    22,
+                                    30
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "generator_survival@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_survival_front",
+        "$accent_color": [
+            0.48,
+            0.32,
+            0.12
+        ],
+        "$arrow_color": [
+            0.85,
+            0.58,
+            0.22
+        ],
+        "$show_flame": true
+    },
+    "generator_survival_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_survival",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_furnace@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_furnace_front",
+        "$accent_color": [
+            0.7,
+            0.3,
+            0.06
+        ],
+        "$arrow_color": [
+            0.96,
+            0.54,
+            0.14
+        ],
+        "$show_flame": true
+    },
+    "generator_furnace_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_furnace",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_culinary@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_culinary_front",
+        "$accent_color": [
+            0.62,
+            0.42,
+            0.05
+        ],
+        "$arrow_color": [
+            0.92,
+            0.68,
+            0.18
+        ]
+    },
+    "generator_culinary_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_culinary",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_potion@STGERecipeUI.layout_item_out": {
+        "$face_texture": "textures/blocks/stge/generator_potion_front",
+        "$accent_color": [
+            0.5,
+            0.16,
+            0.68
+        ],
+        "$arrow_color": [
+            0.76,
+            0.34,
+            0.92
+        ]
+    },
+    "generator_potion_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_potion",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_tnt@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_tnt_front",
+        "$accent_color": [
+            0.72,
+            0.14,
+            0.12
+        ],
+        "$arrow_mask": "textures/ui/skybluetech/progress/arrow_redstone_fill"
+    },
+    "generator_tnt_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_tnt",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_lava@STGERecipeUI.layout_fluid": {
+        "$face_texture": "textures/blocks/stge/generator_lava_front",
+        "$accent_color": [
+            0.76,
+            0.26,
+            0.05
+        ],
+        "$arrow_mask": "textures/ui/skybluetech/progress/arrow_lava_fill",
+        "$show_flame": true
+    },
+    "generator_lava_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_lava",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_pink@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_pink_front",
+        "$accent_color": [
+            0.74,
+            0.2,
+            0.46
+        ],
+        "$arrow_color": [
+            0.96,
+            0.48,
+            0.72
+        ]
+    },
+    "generator_pink_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_pink",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_netherstar@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_netherstar_front",
+        "$accent_color": [
+            0.36,
+            0.26,
+            0.56
+        ],
+        "$arrow_color": [
+            0.78,
+            0.68,
+            0.96
+        ]
+    },
+    "generator_netherstar_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_netherstar",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_ender@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_ender_front",
+        "$accent_color": [
+            0.06,
+            0.46,
+            0.38
+        ],
+        "$arrow_color": [
+            0.16,
+            0.76,
+            0.62
+        ]
+    },
+    "generator_ender_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_ender",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_redstone@STGERecipeUI.layout_fluid_item": {
+        "$face_texture": "textures/blocks/stge/generator_redstone_front",
+        "$accent_color": [
+            0.74,
+            0.1,
+            0.1
+        ],
+        "$arrow_mask": "textures/ui/skybluetech/progress/arrow_redstone_fill",
+        "$show_flame": true,
+        "$flame_mask": "textures/ui/skybluetech/progress/flame_redstone_mask"
+    },
+    "generator_redstone_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_redstone",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_overclock@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_overclock_front",
+        "$accent_color": [
+            0.06,
+            0.42,
+            0.68
+        ],
+        "$arrow_color": [
+            0.18,
+            0.74,
+            0.98
+        ]
+    },
+    "generator_overclock_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_overclock",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_dragonsbreath@STGERecipeUI.layout_item_out": {
+        "$face_texture": "textures/blocks/stge/generator_dragonsbreath_front",
+        "$accent_color": [
+            0.46,
+            0.12,
+            0.62
+        ],
+        "$arrow_color": [
+            0.72,
+            0.26,
+            0.9
+        ]
+    },
+    "generator_dragonsbreath_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_dragonsbreath",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_ice@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_ice_front",
+        "$accent_color": [
+            0.1,
+            0.44,
+            0.66
+        ],
+        "$arrow_color": [
+            0.38,
+            0.82,
+            0.98
+        ]
+    },
+    "generator_ice_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_ice",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_death@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_death_front",
+        "$accent_color": [
+            0.48,
+            0.12,
+            0.18
+        ],
+        "$arrow_color": [
+            0.68,
+            0.2,
+            0.28
+        ]
+    },
+    "generator_death_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_death",
+        "size": [
+            180,
+            64
+        ]
+    },
+    "generator_enchant@STGERecipeUI.layout_item": {
+        "$face_texture": "textures/blocks/stge/generator_enchant_front",
+        "$accent_color": [
+            0.4,
+            0.22,
+            0.72
+        ],
+        "$arrow_color": [
+            0.66,
+            0.42,
+            0.96
+        ]
+    },
+    "generator_enchant_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_enchant",
+        "size": [
+            180,
+            64
+        ],
+        "$show_enchant_label": true,
+        "$single_item_offset": [
+            13,
+            17
+        ]
+    },
+    "generator_slime@STGERecipeUI.layout_dual_out": {
+        "$face_texture": "textures/blocks/stge/generator_slime_front",
+        "$accent_color": [
+            0.18,
+            0.5,
+            0.14
+        ],
+        "$arrow_color": [
+            0.42,
+            0.84,
+            0.3
+        ]
+    },
+    "generator_slime_mini@MachineRecipeLib.mini_row": {
+        "$recipe_content": "STGERecipeUI.generator_slime",
+        "size": [
+            180,
+            64
+        ]
+    }
+}

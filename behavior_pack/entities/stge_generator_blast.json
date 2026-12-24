@@ -1,0 +1,39 @@
+{
+    "format_version": "1.16.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "stge:generator_blast",
+            "runtime_identifier": "minecraft:tnt",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "components": {
+            "minecraft:type_family": {
+                "family": [
+                    "stge_generator_blast",
+                    "inanimate"
+                ]
+            },
+            "minecraft:collision_box": {
+                "width": 0,
+                "height": 0
+            },
+            "minecraft:physics": {
+                "has_collision": false,
+                "has_gravity": false
+            },
+            "minecraft:explode": {
+                "fuse_length": 0,
+                "fuse_lit": true,
+                "power": 2,
+                "causes_fire": false,
+                "breaks_blocks": false
+            },
+            "minecraft:pushable": {
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            }
+        }
+    }
+}

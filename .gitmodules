@@ -1,0 +1,4 @@
+[submodule "behavior_pack/stge_scripts/tooldelta"]
+	path = behavior_pack/stge_scripts/tooldelta
+	url = https://github.com/SuperScript-PRC/ToolDeltaMod.git
+	branch = lite

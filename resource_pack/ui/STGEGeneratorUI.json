@@ -1,0 +1,3868 @@
+{
+    "namespace": "STGEGeneratorUI",
+    "content": {
+        "type": "panel",
+        "controls": [
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        12,
+                        26
+                    ],
+                    "size": [
+                        12,
+                        58
+                    ]
+                }
+            },
+            {
+                "energy_text": {
+                    "type": "label",
+                    "text": "0 / 0 RF",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        34,
+                        25
+                    ],
+                    "size": [
+                        180,
+                        10
+                    ]
+                }
+            },
+            {
+                "power_text": {
+                    "type": "label",
+                    "text": "当前发电：0 RF/t",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        34,
+                        39
+                    ],
+                    "size": [
+                        180,
+                        10
+                    ]
+                }
+            },
+            {
+                "input_label": {
+                    "type": "label",
+                    "text": "燃料",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        39,
+                        53
+                    ],
+                    "size": [
+                        42,
+                        10
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        40,
+                        65
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "secondary_label": {
+                    "type": "label",
+                    "text": "牛奶",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        65,
+                        53
+                    ],
+                    "size": [
+                        38,
+                        10
+                    ]
+                }
+            },
+            {
+                "secondary_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 1,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        65,
+                        65
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        92,
+                        67
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        91,
+                        66
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "output_label": {
+                    "type": "label",
+                    "text": "空容器",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        126,
+                        53
+                    ],
+                    "size": [
+                        42,
+                        10
+                    ]
+                }
+            },
+            {
+                "output_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 2,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        129,
+                        65
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "upgrade_label": {
+                    "type": "label",
+                    "text": "速度卡",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        180,
+                        53
+                    ],
+                    "size": [
+                        42,
+                        10
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        184,
+                        65
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "fluid_display@SkybluePanelLib.fluid_tank": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        156,
+                        53
+                    ],
+                    "size": [
+                        18,
+                        41
+                    ]
+                }
+            },
+            {
+                "progress_text": {
+                    "type": "label",
+                    "text": "燃烧进度：0%",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        34,
+                        84
+                    ],
+                    "size": [
+                        114,
+                        10
+                    ]
+                }
+            },
+            {
+                "fluid_text": {
+                    "type": "label",
+                    "text": "",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        34,
+                        97
+                    ],
+                    "size": [
+                        178,
+                        10
+                    ]
+                }
+            },
+            {
+                "mode_text": {
+                    "type": "label",
+                    "text": "红石：始终运行",
+                    "color": [
+                        0.2588,
+                        0.2588,
+                        0.2588
+                    ],
+                    "text_alignment": "left",
+                    "font_type": "default",
+                    "font_scale_factor": 0.9,
+                    "layer": 4,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        12,
+                        110
+                    ],
+                    "size": [
+                        200,
+                        10
+                    ]
+                }
+            },
+            {
+                "redstone_0@common.button": {
+                    "type": "button",
+                    "layer": 5,
+                    "$control_alpha": 1,
+                    "$is_new_nine_slice": false,
+                    "$texture_layer": 2,
+                    "$nine_slice_buttom": 0,
+                    "$nine_slice_left": 0,
+                    "$nine_slice_right": 0,
+                    "$nine_slice_top": 0,
+                    "$label_font_size": "normal",
+                    "$label_offset": [
+                        0,
+                        0
+                    ],
+                    "$default_texture": "textures/ui/skybluetech/button_default",
+                    "$hover_texture": "textures/ui/skybluetech/button_hovered",
+                    "$pressed_texture": "textures/ui/skybluetech/button_pressed",
+                    "$nineslice_size": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_text": "始终运行",
+                    "$label_color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_font_scale_factor": 0.75,
+                    "$label_layer": 3,
+                    "$pressed_button_name": "#STGEGeneratorUI.redstone_0",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "$pressed_button_name",
+                            "mapping_type": "pressed"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default@netease_editor_template_namespace.default": {}
+                        },
+                        {
+                            "hover@netease_editor_template_namespace.hover": {}
+                        },
+                        {
+                            "pressed@netease_editor_template_namespace.pressed": {}
+                        },
+                        {
+                            "button_label@netease_editor_template_namespace.button_label": {}
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        12,
+                        122
+                    ],
+                    "size": [
+                        45,
+                        12
+                    ]
+                }
+            },
+            {
+                "redstone_1@common.button": {
+                    "type": "button",
+                    "layer": 5,
+                    "$control_alpha": 1,
+                    "$is_new_nine_slice": false,
+                    "$texture_layer": 2,
+                    "$nine_slice_buttom": 0,
+                    "$nine_slice_left": 0,
+                    "$nine_slice_right": 0,
+                    "$nine_slice_top": 0,
+                    "$label_font_size": "normal",
+                    "$label_offset": [
+                        0,
+                        0
+                    ],
+                    "$default_texture": "textures/ui/skybluetech/button_default",
+                    "$hover_texture": "textures/ui/skybluetech/button_hovered",
+                    "$pressed_texture": "textures/ui/skybluetech/button_pressed",
+                    "$nineslice_size": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_text": "有信号",
+                    "$label_color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_font_scale_factor": 0.75,
+                    "$label_layer": 3,
+                    "$pressed_button_name": "#STGEGeneratorUI.redstone_1",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "$pressed_button_name",
+                            "mapping_type": "pressed"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default@netease_editor_template_namespace.default": {}
+                        },
+                        {
+                            "hover@netease_editor_template_namespace.hover": {}
+                        },
+                        {
+                            "pressed@netease_editor_template_namespace.pressed": {}
+                        },
+                        {
+                            "button_label@netease_editor_template_namespace.button_label": {}
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        61,
+                        122
+                    ],
+                    "size": [
+                        45,
+                        12
+                    ]
+                }
+            },
+            {
+                "redstone_2@common.button": {
+                    "type": "button",
+                    "layer": 5,
+                    "$control_alpha": 1,
+                    "$is_new_nine_slice": false,
+                    "$texture_layer": 2,
+                    "$nine_slice_buttom": 0,
+                    "$nine_slice_left": 0,
+                    "$nine_slice_right": 0,
+                    "$nine_slice_top": 0,
+                    "$label_font_size": "normal",
+                    "$label_offset": [
+                        0,
+                        0
+                    ],
+                    "$default_texture": "textures/ui/skybluetech/button_default",
+                    "$hover_texture": "textures/ui/skybluetech/button_hovered",
+                    "$pressed_texture": "textures/ui/skybluetech/button_pressed",
+                    "$nineslice_size": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_text": "无信号",
+                    "$label_color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_font_scale_factor": 0.75,
+                    "$label_layer": 3,
+                    "$pressed_button_name": "#STGEGeneratorUI.redstone_2",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "$pressed_button_name",
+                            "mapping_type": "pressed"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default@netease_editor_template_namespace.default": {}
+                        },
+                        {
+                            "hover@netease_editor_template_namespace.hover": {}
+                        },
+                        {
+                            "pressed@netease_editor_template_namespace.pressed": {}
+                        },
+                        {
+                            "button_label@netease_editor_template_namespace.button_label": {}
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        110,
+                        122
+                    ],
+                    "size": [
+                        45,
+                        12
+                    ]
+                }
+            },
+            {
+                "redstone_3@common.button": {
+                    "type": "button",
+                    "layer": 5,
+                    "$control_alpha": 1,
+                    "$is_new_nine_slice": false,
+                    "$texture_layer": 2,
+                    "$nine_slice_buttom": 0,
+                    "$nine_slice_left": 0,
+                    "$nine_slice_right": 0,
+                    "$nine_slice_top": 0,
+                    "$label_font_size": "normal",
+                    "$label_offset": [
+                        0,
+                        0
+                    ],
+                    "$default_texture": "textures/ui/skybluetech/button_default",
+                    "$hover_texture": "textures/ui/skybluetech/button_hovered",
+                    "$pressed_texture": "textures/ui/skybluetech/button_pressed",
+                    "$nineslice_size": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_text": "脉冲",
+                    "$label_color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "$label_font_scale_factor": 0.75,
+                    "$label_layer": 3,
+                    "$pressed_button_name": "#STGEGeneratorUI.redstone_3",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "$pressed_button_name",
+                            "mapping_type": "pressed"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default@netease_editor_template_namespace.default": {}
+                        },
+                        {
+                            "hover@netease_editor_template_namespace.hover": {}
+                        },
+                        {
+                            "pressed@netease_editor_template_namespace.pressed": {}
+                        },
+                        {
+                            "button_label@netease_editor_template_namespace.button_label": {}
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        159,
+                        122
+                    ],
+                    "size": [
+                        45,
+                        12
+                    ]
+                }
+            }
+        ]
+    },
+    "potion_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_potion_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        55,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        77,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        76,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "output_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 2,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        103,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "redstone_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_redstone_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "fluid_display@SkybluePanelLib.fluid_tank": {
+                    "layer": 2,
+                    "$tank_ticks": "textures/ui/skybluetech/slot_visual/tank_ticks_32",
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        53,
+                        24
+                    ],
+                    "size": [
+                        18,
+                        34
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        75,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        97,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        96,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "ice_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_ice_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "tnt_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_tnt_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.content",
+        "$panel_size": [
+            224,
+            230
+        ],
+        "$content_size": [
+            210,
+            128
+        ],
+        "$title_text": "实用发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "potion_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.potion_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "药水发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "redstone_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.redstone_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "高热红石发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "ice_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.ice_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "霜冻发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "tnt_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.tnt_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "TNT发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "netherstar_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_netherstar_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "netherstar_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.netherstar_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "下界之星发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "death_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_death_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "death_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.death_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "不死发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "culinary_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_culinary_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "culinary_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.culinary_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "厨用发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "ender_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_ender_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "ender_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.ender_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "末影发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "furnace_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_furnace_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "furnace_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.furnace_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "熔炉发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "overclock_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_overclock_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "overclock_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.overclock_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "超频发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "pink_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_pink_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "pink_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.pink_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "粉红发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "enchant_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_enchant_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "enchant_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.enchant_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "祛魔发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "survival_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_survival_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "survival_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.survival_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "生存者发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "dragonsbreath_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_dragonsbreath_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        55,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        77,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        76,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "output_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 2,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        103,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "dragonsbreath_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.dragonsbreath_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "龙息发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "lava_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_lava_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "fluid_display@SkybluePanelLib.fluid_tank": {
+                    "layer": 2,
+                    "$tank_ticks": "textures/ui/skybluetech/slot_visual/tank_ticks_32",
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        64,
+                        25
+                    ],
+                    "size": [
+                        18,
+                        34
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        86,
+                        32
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        85,
+                        31
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "lava_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.lava_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "熔岩发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    },
+    "slime_content": {
+        "type": "panel",
+        "controls": [
+            {
+                "machine_face": {
+                    "type": "image",
+                    "texture": "textures/blocks/stge/generator_slime_front",
+                    "alpha": 0.12,
+                    "layer": 0,
+                    "keep_ratio": false,
+                    "fill": true,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        63,
+                        16
+                    ],
+                    "size": [
+                        50,
+                        50
+                    ]
+                }
+            },
+            {
+                "upgrade_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 3,
+                                "layer": 3,
+                                "$cell_overlay_ref": "SkybluePanelLib.upgrade_slot_img"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "redstone_cycle": {
+                    "type": "panel",
+                    "layer": 5,
+                    "controls": [
+                        {
+                            "bg": {
+                                "type": "image",
+                                "texture": "textures/ui/skybluetech/button_default",
+                                "nineslice_size": 1,
+                                "layer": 0,
+                                "keep_ratio": false,
+                                "fill": true
+                            }
+                        },
+                        {
+                            "icon": {
+                                "type": "custom",
+                                "renderer": "inventory_item_renderer",
+                                "size": [
+                                    16,
+                                    16
+                                ],
+                                "layer": 1,
+                                "property_bag": {
+                                    "#item_id_aux": 131072
+                                }
+                            }
+                        },
+                        {
+                            "info@SkybluePanelLib.hover_info": {
+                                "$pressed_button_name": "#STGEGeneratorUI.redstone_cycle",
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "$pressed_button_name",
+                                        "mapping_type": "pressed"
+                                    }
+                                ],
+                                "sound_name": "random.click"
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        7,
+                        36
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "input_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 0,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        55,
+                        22
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "secondary_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 1,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        55,
+                        42
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "progress@SkybluePanelLib.progress_sprite": {
+                    "layer": 2,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        77,
+                        34
+                    ],
+                    "size": [
+                        22,
+                        15
+                    ]
+                }
+            },
+            {
+                "recipe_check_btn@SkybluePanelLib.recipe_overlay_btn": {
+                    "layer": 7,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        76,
+                        33
+                    ],
+                    "size": [
+                        24,
+                        17
+                    ]
+                }
+            },
+            {
+                "output_slot": {
+                    "type": "stack_panel",
+                    "collection_name": "netease_container",
+                    "layer": 3,
+                    "controls": [
+                        {
+                            "slot@netease_container.custom_grid_item": {
+                                "collection_index": 2,
+                                "layer": 3
+                            }
+                        }
+                    ],
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        103,
+                        32
+                    ],
+                    "size": [
+                        18,
+                        18
+                    ]
+                }
+            },
+            {
+                "power_bar@SkybluePanelLib.energy_meter": {
+                    "layer": 1,
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        151,
+                        16
+                    ],
+                    "size": [
+                        18,
+                        54
+                    ]
+                }
+            }
+        ]
+    },
+    "slime_main@common.inventory_screen_common": {
+        "$screen_content": "SkybluePanelLib.machine_screen",
+        "$machine_content": "STGEGeneratorUI.slime_content",
+        "$panel_size": [
+            176,
+            166
+        ],
+        "$content_size": [
+            162,
+            62
+        ],
+        "$title_text": "史莱姆发电机",
+        "$has_tabs": true,
+        "$has_upgrades": false,
+        "$show_led": true
+    }
+}

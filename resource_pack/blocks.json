@@ -1,0 +1,228 @@
+{
+    "format_version": [
+        1,
+        1,
+        0
+    ],
+    "stge:generator_survival": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_survival_bottom",
+            "up": "stge:generator_survival_top",
+            "north": "stge:generator_survival_front",
+            "south": "stge:generator_survival_side",
+            "east": "stge:generator_survival_side",
+            "west": "stge:generator_survival_side"
+        }
+    },
+    "stge:generator_furnace": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_furnace_bottom",
+            "up": "stge:generator_furnace_top",
+            "north": "stge:generator_furnace_front",
+            "south": "stge:generator_furnace_side",
+            "east": "stge:generator_furnace_side",
+            "west": "stge:generator_furnace_side"
+        }
+    },
+    "stge:generator_culinary": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_culinary_bottom",
+            "up": "stge:generator_culinary_top",
+            "north": "stge:generator_culinary_front",
+            "south": "stge:generator_culinary_side",
+            "east": "stge:generator_culinary_side",
+            "west": "stge:generator_culinary_side"
+        }
+    },
+    "stge:generator_potion": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_potion_bottom",
+            "up": "stge:generator_potion_top",
+            "north": "stge:generator_potion_front",
+            "south": "stge:generator_potion_side",
+            "east": "stge:generator_potion_side",
+            "west": "stge:generator_potion_side"
+        }
+    },
+    "stge:generator_tnt": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_tnt_bottom",
+            "up": "stge:generator_tnt_top",
+            "north": "stge:generator_tnt_front",
+            "south": "stge:generator_tnt_side",
+            "east": "stge:generator_tnt_side",
+            "west": "stge:generator_tnt_side"
+        }
+    },
+    "stge:generator_lava": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_lava_bottom",
+            "up": "stge:generator_lava_top",
+            "north": "stge:generator_lava_front",
+            "south": "stge:generator_lava_side",
+            "east": "stge:generator_lava_side",
+            "west": "stge:generator_lava_side"
+        }
+    },
+    "stge:generator_pink": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_pink_bottom",
+            "up": "stge:generator_pink_top",
+            "north": "stge:generator_pink_front",
+            "south": "stge:generator_pink_side",
+            "east": "stge:generator_pink_side",
+            "west": "stge:generator_pink_side"
+        }
+    },
+    "stge:generator_netherstar": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_netherstar_bottom",
+            "up": "stge:generator_netherstar_top",
+            "north": "stge:generator_netherstar_front",
+            "south": "stge:generator_netherstar_side",
+            "east": "stge:generator_netherstar_side",
+            "west": "stge:generator_netherstar_side"
+        }
+    },
+    "stge:generator_ender": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_ender_bottom",
+            "up": "stge:generator_ender_top",
+            "north": "stge:generator_ender_front",
+            "south": "stge:generator_ender_side",
+            "east": "stge:generator_ender_side",
+            "west": "stge:generator_ender_side"
+        }
+    },
+    "stge:generator_redstone": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_redstone_bottom",
+            "up": "stge:generator_redstone_top",
+            "north": "stge:generator_redstone_front",
+            "south": "stge:generator_redstone_side",
+            "east": "stge:generator_redstone_side",
+            "west": "stge:generator_redstone_side"
+        }
+    },
+    "stge:generator_overclock": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_overclock_bottom",
+            "up": "stge:generator_overclock_top",
+            "north": "stge:generator_overclock_front",
+            "south": "stge:generator_overclock_side",
+            "east": "stge:generator_overclock_side",
+            "west": "stge:generator_overclock_side"
+        }
+    },
+    "stge:generator_dragonsbreath": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_dragonsbreath_bottom",
+            "up": "stge:generator_dragonsbreath_top",
+            "north": "stge:generator_dragonsbreath_front",
+            "south": "stge:generator_dragonsbreath_side",
+            "east": "stge:generator_dragonsbreath_side",
+            "west": "stge:generator_dragonsbreath_side"
+        }
+    },
+    "stge:generator_ice": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_ice_bottom",
+            "up": "stge:generator_ice_top",
+            "north": "stge:generator_ice_front",
+            "south": "stge:generator_ice_side",
+            "east": "stge:generator_ice_side",
+            "west": "stge:generator_ice_side"
+        }
+    },
+    "stge:generator_death": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_death_bottom",
+            "up": "stge:generator_death_top",
+            "north": "stge:generator_death_front",
+            "south": "stge:generator_death_side",
+            "east": "stge:generator_death_side",
+            "west": "stge:generator_death_side"
+        }
+    },
+    "stge:generator_enchant": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_enchant_bottom",
+            "up": "stge:generator_enchant_top",
+            "north": "stge:generator_enchant_front",
+            "south": "stge:generator_enchant_side",
+            "east": "stge:generator_enchant_side",
+            "west": "stge:generator_enchant_side"
+        }
+    },
+    "stge:generator_slime": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:generator_slime_bottom",
+            "up": "stge:generator_slime_top",
+            "north": "stge:generator_slime_front",
+            "south": "stge:generator_slime_side",
+            "east": "stge:generator_slime_side",
+            "west": "stge:generator_slime_side"
+        }
+    },
+    "stge:rainbow_generator": {
+        "client_entity": {},
+        "sound": "iron",
+        "textures": {
+            "down": "stge:rainbow_generator_side",
+            "up": "stge:rainbow_generator_side",
+            "north": "stge:rainbow_generator_side",
+            "south": "stge:rainbow_generator_side",
+            "east": "stge:rainbow_generator_side",
+            "west": "stge:rainbow_generator_side"
+        }
+    },
+    "stge:rainbow_generator_top": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:rainbow_generator_top_center",
+            "up": "stge:rainbow_generator_top_side",
+            "north": "stge:rainbow_generator_top_side",
+            "south": "stge:rainbow_generator_top_side",
+            "east": "stge:rainbow_generator_top_side",
+            "west": "stge:rainbow_generator_top_side"
+        }
+    },
+    "stge:rainbow_generator_bottom": {
+        "sound": "iron",
+        "textures": {
+            "down": "stge:rainbow_generator_bottom_side",
+            "up": "stge:rainbow_generator_bottom_center",
+            "north": "stge:rainbow_generator_bottom_side",
+            "south": "stge:rainbow_generator_bottom_side",
+            "east": "stge:rainbow_generator_bottom_side",
+            "west": "stge:rainbow_generator_bottom_side"
+        }
+    },
+    "stge:creative_chest": {
+        "sound": "stone",
+        "textures": {
+            "down": "stge:creative_chest_top",
+            "up": "stge:creative_chest_top",
+            "north": "stge:creative_chest_front",
+            "south": "stge:creative_chest_side",
+            "east": "stge:creative_chest_side",
+            "west": "stge:creative_chest_side"
+        }
+    }
+}

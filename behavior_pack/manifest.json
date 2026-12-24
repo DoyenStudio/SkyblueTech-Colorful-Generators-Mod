@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "蔚蓝科技：彩虹能量 BP",
+    "description": "17 RF generators for SkyblueTech",
+    "uuid": "1f03b1f7-4932-429a-8fde-710cd191163a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2c4a791b-2ca0-4fcc-965b-8b7e5073960c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4a623d08-65d0-4116-ab02-c2ce4feecff1",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "uuid": "e94f6ed0-5894-4dc6-9091-fe2b685e5747",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

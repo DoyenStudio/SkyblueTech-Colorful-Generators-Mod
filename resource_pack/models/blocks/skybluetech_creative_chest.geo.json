@@ -1,0 +1,191 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.stge.creative_chest",
+                "texture_width": 16,
+                "texture_height": 16,
+                "visible_bounds_width": 2,
+                "visible_bounds_height": 2,
+                "visible_bounds_offset": [
+                    0,
+                    0.5,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "root",
+                    "pivot": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -7,
+                                0,
+                                -7
+                            ],
+                            "size": [
+                                14,
+                                14,
+                                14
+                            ],
+                            "uv": {
+                                "down": {
+                                    "uv": [
+                                        1,
+                                        1
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "down"
+                                },
+                                "up": {
+                                    "uv": [
+                                        1,
+                                        1
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "up"
+                                },
+                                "north": {
+                                    "uv": [
+                                        1,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "north"
+                                },
+                                "south": {
+                                    "uv": [
+                                        1,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "south"
+                                },
+                                "east": {
+                                    "uv": [
+                                        1,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "east"
+                                },
+                                "west": {
+                                    "uv": [
+                                        1,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "west"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -2,
+                                6,
+                                -8
+                            ],
+                            "size": [
+                                4,
+                                5,
+                                1
+                            ],
+                            "uv": {
+                                "down": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "down"
+                                },
+                                "up": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "up"
+                                },
+                                "north": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "north"
+                                },
+                                "south": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "south"
+                                },
+                                "east": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "east"
+                                },
+                                "west": {
+                                    "uv": [
+                                        6,
+                                        5
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        5
+                                    ],
+                                    "material_instance": "west"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
